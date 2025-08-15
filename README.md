@@ -9,10 +9,6 @@ Welcome to the News App repository! This is a simple web application that provid
 - Filter news articles by categories (e.g., technology, sports, entertainment).
 - Responsive design for various screen sizes.
 
-## Demo
-
-You can try out the live demo of the News App [here](https://github.com/AkashChauhan22110/News-App/).
-
 ## Prerequisites
 
 Before you begin, ensure you have met the following requirements:
@@ -26,4 +22,11 @@ To get a copy of this project up and running on your local machine, follow these
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Akashchauhan22110/News-App.git
+git clone https://github.com/Harsh14-prog/NewsApp.git
+
+Navigate to the project directory:
+cd NewsApp
+
+Open index.html in your web browser to start using the application.
+```
+
